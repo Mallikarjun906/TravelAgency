@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    padding: auto;
+}
+.main-content{
+    
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+.main-content #search{
+    margin-left: 500px;
+    border-radius: 5px;
+    text-decoration: none;
+    shape-outside: margin-box;
+    box-shadow: 0px 0px 15px rgb(5, 5, 5);
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    border: none;
+    
+}
+.main-content #search::placeholder{
+    color: black;
+
+}
+.main-content h1{
+    margin-left: 500px;
+}
+.main-content input{
+    margin-top: 40px;
+    width: 150px;
+    border-radius: 5px;
+    
+    
+}
+label{
+    margin-left: 548px;
+}

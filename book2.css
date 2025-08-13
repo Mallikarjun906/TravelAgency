@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+  margin-top: 10px;
+  padding: 40px;
+}
+h2{
+    
+    margin-top: 5vh;
+    margin-left: 80vh;
+    font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.booking-card {
+  width: 320px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.booking-card:hover {
+  transform: scale(1.03);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+.card-content p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.book-button {
+  margin-top: 10px;
+  background-color:#35e54c;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+.book-button:hover {
+  background-color: #c62828;
+}
+
+
+
+.customize-button {
+  background-color: #18b41d; /* Green */
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+ margin-left: 900px;
+ margin-top: 50px;
+}
+
+.customize-button:hover {
+  background-color: #b81414;
+}
+.customize-button a{
+    text-decoration: none;
+    color: #f3f3f3;
+}
+
+.book-button a{
+  text-decoration: none;
+  color: white;
+}
