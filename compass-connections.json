@@ -1,0 +1,44 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "a64f35c0-80e9-4ab5-b5d4-0597e04b6f35",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1752904286219"
+        }
+      },
+      "favorite": {
+        "name": "cluster0.tdq8nfl.mongodb.net"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://prajwalumarani2005:Prajwal@cluster0.tdq8nfl.mongodb.net/backend",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "cb746b8d-efe7-4635-ba65-c583a881b88b",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1752904049766"
+        }
+      },
+      "favorite": {
+        "name": "cluster0.tdq8nfl.mongodb.net"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://prajwalumarani2005:Prajwal@cluster0.tdq8nfl.mongodb.net/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
